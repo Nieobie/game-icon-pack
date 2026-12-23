@@ -1573,6 +1573,13 @@
     "synonyms": ["$", "USD", "美元"]
   },
   {
+    "component_name": "xno",
+    "visual_features": "Nano 符号 Ӿ（带两条横线的 X）",
+    "core_semantic": "Nano (XNO) 加密货币",
+    "use_cases": ["加密货币", "支付", "金融"],
+    "synonyms": ["XNO", "Nano", "Ӿ", "纳诺币"]
+  },
+  {
     "component_name": "yen",
     "visual_features": "汉字「円」",
     "core_semantic": "日元（汉字写法）",
